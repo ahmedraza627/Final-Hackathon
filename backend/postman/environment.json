@@ -1,0 +1,29 @@
+{
+  "name": "Helplytics local",
+  "values": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "accessToken",
+      "value": "",
+      "enabled": true,
+      "type": "secret"
+    },
+    {
+      "key": "requestId",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    },
+    {
+      "key": "notificationId",
+      "value": "",
+      "enabled": true,
+      "type": "default"
+    }
+  ]
+}
